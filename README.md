@@ -2,12 +2,13 @@
 Tools to support SAP development
 
 ## SAP Cost Centre Hierarchy
-SAP Analytics Cloud (SAC) exports can need cleaning before they are useful for reporting. Cost centre codes, descriptions and reporting groups may sit in separate tables, leaving analysts to piece the hierarchy together manually. cost_centre_hierarchy.py automates that work and produces tables you can reuse each time you receive a new export.
+SAP Analytics Cloud (SAC) exports can need cleaning before they are useful for reporting. Cost centre codes, descriptions and reporting groups may sit in separate tables, leaving analysts to piece the hierarchy together manually. [cost_centre_hierarchy.py](cost_centre_hierarchy.py) automates that work and produces tables you can reuse each time you receive a new export.
 
 ### Run from the command line
 From the project folder, run:
+
 python -m pip install -r requirements.txt
-python cost_centre_hierarchy.py --input mock_sap_export.xlsx
+python cost_centre_hierarchy.py --input SAP_Mock_Export.xlsx
 
 ### Outputs
 
